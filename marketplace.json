@@ -3,41 +3,13 @@
   "version": "v1.0.0",
   "plugins": [
     {
-      "name": "phone-assistant",
-      "displayName": "手机实用助手",
-      "version": "1.0.0",
-      "description": "查询本机状态、整理下载文件、常用控机与系统设置引导的轻量技能包，开箱即用，无需账号。",
-      "author": "Ikmjun",
-      "logo": "",
-      "category": "实用工具",
-      "keywords": [
-        "手机",
-        "控机",
-        "系统",
-        "battery",
-        "storage"
-      ],
-      "license": "Apache-2.0",
-      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
-      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
-      "suggestedPrompts": [
-        "帮我检查当前手机电量和可用存储空间",
-        "整理 /sdcard/Download 目录下最近一周的文件",
-        "带我打开系统无障碍设置并确认状态"
-      ],
-      "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/phone-assistant.zip",
-        "sha256": "b19c5c8ee80f5fbb437768dbc937d00de07c71d8cefafec6a8841dc19cbedd8b"
-      }
-    },
-    {
       "name": "git-helper",
       "displayName": "Git 协作助手",
       "version": "1.0.0",
       "description": "提供规范化提交信息、冲突排查、差异审查与安全检查（防误提交密钥）的开源技能包，无需账号。",
       "author": "Ikmjun",
       "logo": "",
-      "category": "开发工具",
+      "category": "实用工具",
       "keywords": [
         "git",
         "代码",
@@ -55,7 +27,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/git-helper.zip",
-        "sha256": "235f0f3101751d48a5911b5c2814d7f95f822a3f8b1e0966ac56251dfde6dc35"
+        "sha256": "51769ce5c2ecc82879195edd13b49cd061adbf2c5906f10fbd7e17e073859044"
       }
     },
     {
@@ -84,7 +56,35 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/mcp-guide.zip",
-        "sha256": "42524b7cc6e81cab2b61ff39fe1915ca24b13fa73452f65c560046f35848d2f3"
+        "sha256": "92cc17b09d45ef317c5f1c7a637c499ca2fdad548b29516cc198ce10c1b49a1c"
+      }
+    },
+    {
+      "name": "phone-assistant",
+      "displayName": "手机实用助手",
+      "version": "1.0.0",
+      "description": "查询本机状态、整理下载文件、常用控机与系统设置引导的轻量技能包，开箱即用，无需账号。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "实用工具",
+      "keywords": [
+        "手机",
+        "控机",
+        "系统",
+        "battery",
+        "storage"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我检查当前手机电量和可用存储空间",
+        "整理 /sdcard/Download 目录下最近一周的文件",
+        "带我打开系统无障碍设置并确认状态"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/phone-assistant.zip",
+        "sha256": "40c32a3eae4de056591a83707a80eb321f3ebe38bb27e986f317219171643eec"
       }
     }
   ]
