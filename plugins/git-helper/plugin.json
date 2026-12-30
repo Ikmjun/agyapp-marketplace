@@ -1,0 +1,24 @@
+{
+  "name": "git-helper",
+  "displayName": "Git 协作助手",
+  "version": "1.0.0",
+  "description": "提供规范化提交信息、冲突排查、差异审查与安全检查（防误提交密钥）的开源技能包，无需账号。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "git",
+    "代码",
+    "commit",
+    "review",
+    "开发"
+  ],
+  "suggestedPrompts": [
+    "帮我审查当前 git diff 并指出潜在问题",
+    "按改动内容起草一条简洁的中文提交信息",
+    "排查当前分支的 merge 冲突并给出最小修复"
+  ]
+}

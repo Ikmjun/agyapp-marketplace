@@ -1,0 +1,91 @@
+{
+  "name": "Antigravity Android 精选中文市场",
+  "version": "v1.0.0",
+  "plugins": [
+    {
+      "name": "phone-assistant",
+      "displayName": "手机实用助手",
+      "version": "1.0.0",
+      "description": "查询本机状态、整理下载文件、常用控机与系统设置引导的轻量技能包，开箱即用，无需账号。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "实用工具",
+      "keywords": [
+        "手机",
+        "控机",
+        "系统",
+        "battery",
+        "storage"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我检查当前手机电量和可用存储空间",
+        "整理 /sdcard/Download 目录下最近一周的文件",
+        "带我打开系统无障碍设置并确认状态"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/phone-assistant.zip",
+        "sha256": "b19c5c8ee80f5fbb437768dbc937d00de07c71d8cefafec6a8841dc19cbedd8b"
+      }
+    },
+    {
+      "name": "git-helper",
+      "displayName": "Git 协作助手",
+      "version": "1.0.0",
+      "description": "提供规范化提交信息、冲突排查、差异审查与安全检查（防误提交密钥）的开源技能包，无需账号。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "git",
+        "代码",
+        "commit",
+        "review",
+        "开发"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我审查当前 git diff 并指出潜在问题",
+        "按改动内容起草一条简洁的中文提交信息",
+        "排查当前分支的 merge 冲突并给出最小修复"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/git-helper.zip",
+        "sha256": "235f0f3101751d48a5911b5c2814d7f95f822a3f8b1e0966ac56251dfde6dc35"
+      }
+    },
+    {
+      "name": "mcp-guide",
+      "displayName": "第三方 MCP 接入指南",
+      "version": "1.0.0",
+      "description": "指导用户通过「设置 → MCP 服务」安全接入第三方 SSE/HTTP 或本地 stdio 服务，远离不可信插件与明文密钥。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "实用工具",
+      "keywords": [
+        "mcp",
+        "指南",
+        "第三方",
+        "安全",
+        "sse",
+        "stdio"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我把一个 SSE 模式的第三方 MCP 服务接入本 App",
+        "检测 mcp_config.json 配置为什么连不上",
+        "判断某个外部 MCP 服务是否安全可信"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/mcp-guide.zip",
+        "sha256": "42524b7cc6e81cab2b61ff39fe1915ca24b13fa73452f65c560046f35848d2f3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "mcp-guide",
+  "displayName": "第三方 MCP 接入指南",
+  "version": "1.0.0",
+  "description": "指导用户通过「设置 → MCP 服务」安全接入第三方 SSE/HTTP 或本地 stdio 服务，远离不可信插件与明文密钥。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "mcp",
+    "指南",
+    "第三方",
+    "安全",
+    "sse",
+    "stdio"
+  ],
+  "suggestedPrompts": [
+    "帮我把一个 SSE 模式的第三方 MCP 服务接入本 App",
+    "检测 mcp_config.json 配置为什么连不上",
+    "判断某个外部 MCP 服务是否安全可信"
+  ]
+}

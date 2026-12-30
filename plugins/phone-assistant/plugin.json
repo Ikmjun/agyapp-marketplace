@@ -1,0 +1,24 @@
+{
+  "name": "phone-assistant",
+  "displayName": "手机实用助手",
+  "version": "1.0.0",
+  "description": "查询本机状态、整理下载文件、常用控机与系统设置引导的轻量技能包，开箱即用，无需账号。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "手机",
+    "控机",
+    "系统",
+    "battery",
+    "storage"
+  ],
+  "suggestedPrompts": [
+    "帮我检查当前手机电量和可用存储空间",
+    "整理 /sdcard/Download 目录下最近一周的文件",
+    "带我打开系统无障碍设置并确认状态"
+  ]
+}
