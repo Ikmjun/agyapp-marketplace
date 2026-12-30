@@ -1,6 +1,6 @@
 {
   "name": "Antigravity Android 精选中文市场",
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "plugins": [
     {
       "name": "android-compose",
@@ -25,8 +25,8 @@
         "检查这段 Compose 代码是否存在主线程阻塞或多余重组"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/android-compose.zip",
-        "sha256": "d4c141b54878c9deb8b87be6595290def86b90934bd5a6e709416fc419bbd170"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/android-compose.zip",
+        "sha256": "6df20fad37c53e6afa0db95241d51a9704e07396afcde2037e51f3a581107d93"
       }
     },
     {
@@ -52,8 +52,36 @@
         "审查这几个文件的改动，检查线程安全与边界条件"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/code-review.zip",
-        "sha256": "9f66c75800eaa815c2101474ddbba4bf515e65c0e3c1b44da68be791e75de474"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/code-review.zip",
+        "sha256": "5089131b7b839762e1b3a2e93c69fed3ae758a7d49ca10468589d717b1297378"
+      }
+    },
+    {
+      "name": "context7",
+      "displayName": "Context7 最新官方文档",
+      "version": "1.0.0",
+      "description": "免登录、免费的公开远程 MCP：实时检索 Kotlin、Compose、Python、React、Android 等框架的最新官方文档与示例，告别过期 API。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "mcp",
+        "文档",
+        "context7",
+        "kotlin",
+        "compose",
+        "免登录"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "用 Context7 查一下 Jetpack Compose 最新 BasicTextField 写法",
+        "查询 Python requests 与 httpx 的官方异步用法对比"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/context7.zip",
+        "sha256": "d742ca0807771e3864d8d28f47c21362772b0e9c1691b8f46add023bab167b46"
       }
     },
     {
@@ -79,8 +107,8 @@
         "查一下某个开源仓库是如何实现插件系统的"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/deepwiki.zip",
-        "sha256": "202e93b23e69b555a9cc6ff2069d46144e5d2f562b286f9edb6bdc9ed095b826"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/deepwiki.zip",
+        "sha256": "ff21d2e751aaa88ac059d8f9b2af414dd2bae29bbd0c3ffb3cb6fda3ce8cea36"
       }
     },
     {
@@ -106,8 +134,35 @@
         "为当前项目画一张分层架构示意图"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/diagram-design.zip",
-        "sha256": "a3f1788d5a38f8c778cb1cfb4d8c0809326b73dd4c8fb00d48550fc22c331af6"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/diagram-design.zip",
+        "sha256": "3690dabf5d51bdf6beb2355fd9fc3143e6e5ddadea6a6b4d4254ffcfabd351a0"
+      }
+    },
+    {
+      "name": "doc-summarizer",
+      "displayName": "文档与 PDF 精读提取",
+      "version": "1.0.0",
+      "description": "先探测文件结构与目录，再用本地脚本精准提取 PDF、DOCX、CSV、JSON、日志中的核心信息，避免一次读爆上下文。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "实用工具",
+      "keywords": [
+        "pdf",
+        "文档",
+        "总结",
+        "csv",
+        "提取"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "先看这份 PDF 的目录结构，再总结关键结论与数据",
+        "从这个大日志文件里提取所有错误和出现时间"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/doc-summarizer.zip",
+        "sha256": "f225814139799e8b2448486071b98cffaff63d69e49bacfd7aacb9ec9422ea73"
       }
     },
     {
@@ -134,8 +189,35 @@
         "排查当前分支的 merge 冲突并给出最小修复"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/git-helper.zip",
-        "sha256": "d3dc495e637f5b26c995e83d3770740c0342d0daed2c698523af524bee726738"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/git-helper.zip",
+        "sha256": "c74ef1bc949d4295fb839eaff3162a7bc36fd5d57f1a2039df89ea6bb4e82df7"
+      }
+    },
+    {
+      "name": "humanizer-zh",
+      "displayName": "中文去 AI 味润色",
+      "version": "1.0.0",
+      "description": "消除生硬翻译腔与常见 AI 套话（如「总而言之 / 值得注意的是 / 赋能 / 抓手」），让中文表达自然、利落、有人味。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "效率办公",
+      "keywords": [
+        "写作",
+        "润色",
+        "中文",
+        "文案",
+        "去ai味"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我把这段回复改得更自然口语化，去掉 AI 味",
+        "精简这篇产品说明，保留干货并换成自然中文表达"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/humanizer-zh.zip",
+        "sha256": "48f4c0e8233299eb6311bfec5fadf025f814851d4564c43f60a9008f047e1b0b"
       }
     },
     {
@@ -163,8 +245,8 @@
         "判断某个外部 MCP 服务是否安全可信"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/mcp-guide.zip",
-        "sha256": "7c8711de52e7e964c9df0e9c67a0b6d20f8d30aae4b82189036faa6249d85ab8"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/mcp-guide.zip",
+        "sha256": "db37d1b0c71a48d5064c80af308fd077900c19b6933dd3c0721995e70fde6804"
       }
     },
     {
@@ -191,8 +273,8 @@
         "带我打开系统无障碍设置并确认状态"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/phone-assistant.zip",
-        "sha256": "73e9df2d1210f60976b5b139178d5dc61bc8217b053d78ffd6da993d849a0479"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/phone-assistant.zip",
+        "sha256": "8910e1e21b6cea99740f31789eae4e09b2bae9322f8c118973ec22568790da43"
       }
     },
     {
@@ -218,8 +300,116 @@
         "查询上海当前的空气质量与风速"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/public-weather.zip",
-        "sha256": "866f242c4d5ef47322873334b1643e20aa947814c8f48ac88eb53716aee42813"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/public-weather.zip",
+        "sha256": "f489649497e1c3de33732f517939b1601088cde889892b4e70b9ec42bc765052"
+      }
+    },
+    {
+      "name": "recent-trends",
+      "displayName": "近期动态与资讯核查",
+      "version": "1.0.0",
+      "description": "检索近 30 天一手动态、版本更新与社区讨论时，强制核对发布日期、版本号并交叉验证，避免过时信息。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "搜索",
+      "keywords": [
+        "搜索",
+        "新闻",
+        "最新",
+        "趋势",
+        "核查"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "查一下这个开源项目近 30 天发布了哪些新版本",
+        "帮我核查这条技术传闻是否有官方公告"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/recent-trends.zip",
+        "sha256": "02a0104058b9b2f2aed2e6d584cf78bb23cf5923bb5c30a81d6ebe3e5a7f94f5"
+      }
+    },
+    {
+      "name": "research-writer",
+      "displayName": "资料调研与引用写作",
+      "version": "1.0.0",
+      "description": "帮助完成从拟定提纲、多源核验到结构化撰稿的完整调研流程，明确区分事实、推断与待核实项。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "效率办公",
+      "keywords": [
+        "调研",
+        "写作",
+        "报告",
+        "引用",
+        "研究"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我围绕这个主题拟一份调研提纲并列出关键验证点",
+        "把这些零散资料整理成一份带来源标注的精炼报告"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/research-writer.zip",
+        "sha256": "41958a5ade29cbdac2892218674f72a796f7f2b0b593cebb2aedd57480ce9f8d"
+      }
+    },
+    {
+      "name": "security-audit",
+      "displayName": "代码与配置安全审计",
+      "version": "1.0.0",
+      "description": "审查仓库、脚本与配置中的安全隐患：硬编码密钥、命令注入、路径穿越、越权访问与不安全网络配置。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "安全",
+      "keywords": [
+        "安全",
+        "审计",
+        "密钥",
+        "注入",
+        "vulnerability"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我审计这次改动有没有泄露密钥或命令注入风险",
+        "检查这段解压与下载代码是否防住了路径穿越"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/security-audit.zip",
+        "sha256": "2ba654b4dc41ac927517dfe40fb9653a235957411bb0694ccfffa19b5ec0b8b5"
+      }
+    },
+    {
+      "name": "spec-plan-build",
+      "displayName": "需求拆解与分步开发",
+      "version": "1.0.0",
+      "description": "先梳理需求与边界、再拆解最小计划、最后分步实现与验证，防止 Agent 没想清楚就直接乱改代码。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "规划",
+        "架构",
+        "开发",
+        "tdd",
+        "工程"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "先帮我梳理这个功能的需求边界和最小改动计划",
+        "按先测试后实现的方式拆解这个模块的重构步骤"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/spec-plan-build.zip",
+        "sha256": "60c7f5be286bd6495d060df5b3e8911e2341f49e8b2a811961755c17b87f42d0"
       }
     },
     {
@@ -245,8 +435,8 @@
         "检查这段 Compose 界面在浅色和深色模式下的对比度"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/ui-polish.zip",
-        "sha256": "6d80dcabdfb034cfad1483ff575aa3f4a5bfcebb5e648b3c6c46f78c82fbb90b"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.2.0/ui-polish.zip",
+        "sha256": "48dc1b7b4e56cf9d614092a0cbb80788184b062e2fe4972666cfe27e033ce0a9"
       }
     }
   ]
