@@ -1,0 +1,25 @@
+{
+  "name": "context7",
+  "displayName": "Context7 最新官方文档",
+  "version": "1.0.0",
+  "description": "免登录、免费的公开远程 MCP：实时检索 Kotlin、Compose、Python、React、Android 等框架的最新官方文档与示例，告别过期 API。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "开发工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "mcp",
+    "文档",
+    "context7",
+    "kotlin",
+    "compose",
+    "免登录"
+  ],
+  "suggestedPrompts": [
+    "用 Context7 查一下 Jetpack Compose 最新 BasicTextField 写法",
+    "查询 Python requests 与 httpx 的官方异步用法对比"
+  ]
+}

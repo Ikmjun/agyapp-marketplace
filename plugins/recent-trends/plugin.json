@@ -1,0 +1,24 @@
+{
+  "name": "recent-trends",
+  "displayName": "近期动态与资讯核查",
+  "version": "1.0.0",
+  "description": "检索近 30 天一手动态、版本更新与社区讨论时，强制核对发布日期、版本号并交叉验证，避免过时信息。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "搜索",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "搜索",
+    "新闻",
+    "最新",
+    "趋势",
+    "核查"
+  ],
+  "suggestedPrompts": [
+    "查一下这个开源项目近 30 天发布了哪些新版本",
+    "帮我核查这条技术传闻是否有官方公告"
+  ]
+}

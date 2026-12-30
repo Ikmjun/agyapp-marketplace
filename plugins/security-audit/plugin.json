@@ -1,0 +1,24 @@
+{
+  "name": "security-audit",
+  "displayName": "代码与配置安全审计",
+  "version": "1.0.0",
+  "description": "审查仓库、脚本与配置中的安全隐患：硬编码密钥、命令注入、路径穿越、越权访问与不安全网络配置。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "安全",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "安全",
+    "审计",
+    "密钥",
+    "注入",
+    "vulnerability"
+  ],
+  "suggestedPrompts": [
+    "帮我审计这次改动有没有泄露密钥或命令注入风险",
+    "检查这段解压与下载代码是否防住了路径穿越"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "doc-summarizer",
+  "displayName": "文档与 PDF 精读提取",
+  "version": "1.0.0",
+  "description": "先探测文件结构与目录，再用本地脚本精准提取 PDF、DOCX、CSV、JSON、日志中的核心信息，避免一次读爆上下文。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "实用工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "pdf",
+    "文档",
+    "总结",
+    "csv",
+    "提取"
+  ],
+  "suggestedPrompts": [
+    "先看这份 PDF 的目录结构，再总结关键结论与数据",
+    "从这个大日志文件里提取所有错误和出现时间"
+  ]
+}

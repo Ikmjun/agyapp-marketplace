@@ -1,0 +1,24 @@
+{
+  "name": "spec-plan-build",
+  "displayName": "需求拆解与分步开发",
+  "version": "1.0.0",
+  "description": "先梳理需求与边界、再拆解最小计划、最后分步实现与验证，防止 Agent 没想清楚就直接乱改代码。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "开发工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "规划",
+    "架构",
+    "开发",
+    "tdd",
+    "工程"
+  ],
+  "suggestedPrompts": [
+    "先帮我梳理这个功能的需求边界和最小改动计划",
+    "按先测试后实现的方式拆解这个模块的重构步骤"
+  ]
+}

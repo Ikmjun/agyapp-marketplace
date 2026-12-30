@@ -1,0 +1,24 @@
+{
+  "name": "humanizer-zh",
+  "displayName": "中文去 AI 味润色",
+  "version": "1.0.0",
+  "description": "消除生硬翻译腔与常见 AI 套话（如「总而言之 / 值得注意的是 / 赋能 / 抓手」），让中文表达自然、利落、有人味。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "效率办公",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "写作",
+    "润色",
+    "中文",
+    "文案",
+    "去ai味"
+  ],
+  "suggestedPrompts": [
+    "帮我把这段回复改得更自然口语化，去掉 AI 味",
+    "精简这篇产品说明，保留干货并换成自然中文表达"
+  ]
+}

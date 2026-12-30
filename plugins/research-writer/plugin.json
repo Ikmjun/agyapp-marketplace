@@ -1,0 +1,24 @@
+{
+  "name": "research-writer",
+  "displayName": "资料调研与引用写作",
+  "version": "1.0.0",
+  "description": "帮助完成从拟定提纲、多源核验到结构化撰稿的完整调研流程，明确区分事实、推断与待核实项。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "效率办公",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "调研",
+    "写作",
+    "报告",
+    "引用",
+    "研究"
+  ],
+  "suggestedPrompts": [
+    "帮我围绕这个主题拟一份调研提纲并列出关键验证点",
+    "把这些零散资料整理成一份带来源标注的精炼报告"
+  ]
+}
