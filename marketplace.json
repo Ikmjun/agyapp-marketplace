@@ -26,7 +26,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/android-compose.zip",
-        "sha256": "46c91905383b2c3460a4f6e389e4af1f7eaaa3bc1ced303b74b4f872b4dbf581"
+        "sha256": "d4c141b54878c9deb8b87be6595290def86b90934bd5a6e709416fc419bbd170"
       }
     },
     {
@@ -53,7 +53,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/code-review.zip",
-        "sha256": "bba08e5b19f536a0adc9a21145511f863473d60179f2d8c9db654960f7537551"
+        "sha256": "9f66c75800eaa815c2101474ddbba4bf515e65c0e3c1b44da68be791e75de474"
       }
     },
     {
@@ -80,7 +80,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/deepwiki.zip",
-        "sha256": "319381921e53b4c13d94d3188307196a95db0892583a0f7a493e576ff6cdd6ac"
+        "sha256": "202e93b23e69b555a9cc6ff2069d46144e5d2f562b286f9edb6bdc9ed095b826"
       }
     },
     {
@@ -107,7 +107,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/diagram-design.zip",
-        "sha256": "ac2b05bb854d47b5bc25dac825917fd26d20c05f90ca76c764d85797e3394304"
+        "sha256": "a3f1788d5a38f8c778cb1cfb4d8c0809326b73dd4c8fb00d48550fc22c331af6"
       }
     },
     {
@@ -135,7 +135,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/git-helper.zip",
-        "sha256": "235f0f3101751d48a5911b5c2814d7f95f822a3f8b1e0966ac56251dfde6dc35"
+        "sha256": "d3dc495e637f5b26c995e83d3770740c0342d0daed2c698523af524bee726738"
       }
     },
     {
@@ -164,7 +164,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/mcp-guide.zip",
-        "sha256": "42524b7cc6e81cab2b61ff39fe1915ca24b13fa73452f65c560046f35848d2f3"
+        "sha256": "7c8711de52e7e964c9df0e9c67a0b6d20f8d30aae4b82189036faa6249d85ab8"
       }
     },
     {
@@ -192,7 +192,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/phone-assistant.zip",
-        "sha256": "b19c5c8ee80f5fbb437768dbc937d00de07c71d8cefafec6a8841dc19cbedd8b"
+        "sha256": "73e9df2d1210f60976b5b139178d5dc61bc8217b053d78ffd6da993d849a0479"
       }
     },
     {
@@ -219,7 +219,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/public-weather.zip",
-        "sha256": "0c73916c41ac6146bef9b5fe01de1b45a8ace91445ffe30522e03fc4bf8456bc"
+        "sha256": "866f242c4d5ef47322873334b1643e20aa947814c8f48ac88eb53716aee42813"
       }
     },
     {
@@ -246,7 +246,7 @@
       ],
       "source": {
         "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/ui-polish.zip",
-        "sha256": "36bbb0b3f28bb8e676757cfa5490c1fe393fbcbb87a99220271fb2d27128edbd"
+        "sha256": "6d80dcabdfb034cfad1483ff575aa3f4a5bfcebb5e648b3c6c46f78c82fbb90b"
       }
     }
   ]
