@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "weather": {
+      "serverUrl": "https://demo-weather.sidetrip.ai/mcp"
+    }
+  }
+}

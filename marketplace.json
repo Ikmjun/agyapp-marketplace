@@ -1,7 +1,115 @@
 {
   "name": "Antigravity Android 精选中文市场",
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "plugins": [
+    {
+      "name": "android-compose",
+      "displayName": "Android Compose 开发助手",
+      "version": "1.0.0",
+      "description": "针对 Android Jetpack Compose 的常见避坑指南：滚动嵌套塌陷、弹窗上下文丢失、重组优化与后台线程安全。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "android",
+        "kotlin",
+        "compose",
+        "调试",
+        "开发"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "排查这个 BottomSheet 里列表高度变 0 的问题",
+        "检查这段 Compose 代码是否存在主线程阻塞或多余重组"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/android-compose.zip",
+        "sha256": "46c91905383b2c3460a4f6e389e4af1f7eaaa3bc1ced303b74b4f872b4dbf581"
+      }
+    },
+    {
+      "name": "code-review",
+      "displayName": "代码审查与排查",
+      "version": "1.0.0",
+      "description": "面向 Bug 排查与代码审查的工程规范：根因定位、最小改动、线程安全、单测验证与回归检查。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "代码审查",
+        "debug",
+        "测试",
+        "工程",
+        "review"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我定位这个报错的根本原因并给出最小修复方案",
+        "审查这几个文件的改动，检查线程安全与边界条件"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/code-review.zip",
+        "sha256": "bba08e5b19f536a0adc9a21145511f863473d60179f2d8c9db654960f7537551"
+      }
+    },
+    {
+      "name": "deepwiki",
+      "displayName": "DeepWiki 仓库问答",
+      "version": "1.0.0",
+      "description": "免登录、免 API Key 的公开远程 MCP：直接读取任意公开 GitHub 仓库的自动 Wiki 并回答架构与源码问题。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "开发工具",
+      "keywords": [
+        "mcp",
+        "github",
+        "wiki",
+        "代码",
+        "免登录"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我用 DeepWiki 总结一下 google/compose-samples 的目录结构",
+        "查一下某个开源仓库是如何实现插件系统的"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/deepwiki.zip",
+        "sha256": "319381921e53b4c13d94d3188307196a95db0892583a0f7a493e576ff6cdd6ac"
+      }
+    },
+    {
+      "name": "diagram-design",
+      "displayName": "图表与架构图设计",
+      "version": "1.0.0",
+      "description": "指导 Agent 生成干净、可读、深浅色自适应的内联 HTML/SVG 架构图、流程图、时间线与对比图，告别杂乱草图。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "设计",
+      "keywords": [
+        "图表",
+        "svg",
+        "架构图",
+        "流程图",
+        "设计"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "把这段请求流程画成一张清晰的竖向 SVG 流程图",
+        "为当前项目画一张分层架构示意图"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/diagram-design.zip",
+        "sha256": "ac2b05bb854d47b5bc25dac825917fd26d20c05f90ca76c764d85797e3394304"
+      }
+    },
     {
       "name": "git-helper",
       "displayName": "Git 协作助手",
@@ -26,8 +134,8 @@
         "排查当前分支的 merge 冲突并给出最小修复"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/git-helper.zip",
-        "sha256": "51769ce5c2ecc82879195edd13b49cd061adbf2c5906f10fbd7e17e073859044"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/git-helper.zip",
+        "sha256": "235f0f3101751d48a5911b5c2814d7f95f822a3f8b1e0966ac56251dfde6dc35"
       }
     },
     {
@@ -55,8 +163,8 @@
         "判断某个外部 MCP 服务是否安全可信"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/mcp-guide.zip",
-        "sha256": "92cc17b09d45ef317c5f1c7a637c499ca2fdad548b29516cc198ce10c1b49a1c"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/mcp-guide.zip",
+        "sha256": "42524b7cc6e81cab2b61ff39fe1915ca24b13fa73452f65c560046f35848d2f3"
       }
     },
     {
@@ -83,8 +191,62 @@
         "带我打开系统无障碍设置并确认状态"
       ],
       "source": {
-        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.0.0/phone-assistant.zip",
-        "sha256": "40c32a3eae4de056591a83707a80eb321f3ebe38bb27e986f317219171643eec"
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/phone-assistant.zip",
+        "sha256": "b19c5c8ee80f5fbb437768dbc937d00de07c71d8cefafec6a8841dc19cbedd8b"
+      }
+    },
+    {
+      "name": "public-weather",
+      "displayName": "实时天气查询",
+      "version": "1.0.0",
+      "description": "免登录、免 API Key 的公开远程 MCP（基于 Open-Meteo）：查询任意城市的实时天气、预报与空气质量。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "实用工具",
+      "keywords": [
+        "mcp",
+        "天气",
+        "预报",
+        "open-meteo",
+        "免登录"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "查一下北京今天的天气和未来三天温度趋势",
+        "查询上海当前的空气质量与风速"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/public-weather.zip",
+        "sha256": "0c73916c41ac6146bef9b5fe01de1b45a8ace91445ffe30522e03fc4bf8456bc"
+      }
+    },
+    {
+      "name": "ui-polish",
+      "displayName": "UI 细节与规范审查",
+      "version": "1.0.0",
+      "description": "系统审查界面排版层次、文字截断、深浅色对比度、组件一致性与交互防误触细节。",
+      "author": "Ikmjun",
+      "logo": "",
+      "category": "设计",
+      "keywords": [
+        "ui",
+        "设计",
+        "审查",
+        "对比度",
+        "交互"
+      ],
+      "license": "Apache-2.0",
+      "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+      "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+      "suggestedPrompts": [
+        "帮我审查这张页面截图的排版、截断和易用性问题",
+        "检查这段 Compose 界面在浅色和深色模式下的对比度"
+      ],
+      "source": {
+        "url": "https://github.com/Ikmjun/agyapp-marketplace/releases/download/v1.1.0/ui-polish.zip",
+        "sha256": "36bbb0b3f28bb8e676757cfa5490c1fe393fbcbb87a99220271fb2d27128edbd"
       }
     }
   ]

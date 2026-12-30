@@ -1,0 +1,24 @@
+{
+  "name": "ui-polish",
+  "displayName": "UI 细节与规范审查",
+  "version": "1.0.0",
+  "description": "系统审查界面排版层次、文字截断、深浅色对比度、组件一致性与交互防误触细节。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "设计",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "ui",
+    "设计",
+    "审查",
+    "对比度",
+    "交互"
+  ],
+  "suggestedPrompts": [
+    "帮我审查这张页面截图的排版、截断和易用性问题",
+    "检查这段 Compose 界面在浅色和深色模式下的对比度"
+  ]
+}

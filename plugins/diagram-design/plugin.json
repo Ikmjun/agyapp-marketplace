@@ -1,0 +1,24 @@
+{
+  "name": "diagram-design",
+  "displayName": "图表与架构图设计",
+  "version": "1.0.0",
+  "description": "指导 Agent 生成干净、可读、深浅色自适应的内联 HTML/SVG 架构图、流程图、时间线与对比图，告别杂乱草图。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "设计",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "图表",
+    "svg",
+    "架构图",
+    "流程图",
+    "设计"
+  ],
+  "suggestedPrompts": [
+    "把这段请求流程画成一张清晰的竖向 SVG 流程图",
+    "为当前项目画一张分层架构示意图"
+  ]
+}

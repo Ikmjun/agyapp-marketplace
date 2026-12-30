@@ -1,0 +1,24 @@
+{
+  "name": "android-compose",
+  "displayName": "Android Compose 开发助手",
+  "version": "1.0.0",
+  "description": "针对 Android Jetpack Compose 的常见避坑指南：滚动嵌套塌陷、弹窗上下文丢失、重组优化与后台线程安全。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "开发工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "android",
+    "kotlin",
+    "compose",
+    "调试",
+    "开发"
+  ],
+  "suggestedPrompts": [
+    "排查这个 BottomSheet 里列表高度变 0 的问题",
+    "检查这段 Compose 代码是否存在主线程阻塞或多余重组"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "deepwiki",
+  "displayName": "DeepWiki 仓库问答",
+  "version": "1.0.0",
+  "description": "免登录、免 API Key 的公开远程 MCP：直接读取任意公开 GitHub 仓库的自动 Wiki 并回答架构与源码问题。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "开发工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "mcp",
+    "github",
+    "wiki",
+    "代码",
+    "免登录"
+  ],
+  "suggestedPrompts": [
+    "帮我用 DeepWiki 总结一下 google/compose-samples 的目录结构",
+    "查一下某个开源仓库是如何实现插件系统的"
+  ]
+}

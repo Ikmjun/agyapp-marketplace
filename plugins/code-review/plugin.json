@@ -1,0 +1,24 @@
+{
+  "name": "code-review",
+  "displayName": "代码审查与排查",
+  "version": "1.0.0",
+  "description": "面向 Bug 排查与代码审查的工程规范：根因定位、最小改动、线程安全、单测验证与回归检查。",
+  "author": {
+    "name": "Ikmjun"
+  },
+  "license": "Apache-2.0",
+  "category": "开发工具",
+  "homepage": "https://github.com/Ikmjun/agyapp-marketplace",
+  "repository": "https://github.com/Ikmjun/agyapp-marketplace",
+  "keywords": [
+    "代码审查",
+    "debug",
+    "测试",
+    "工程",
+    "review"
+  ],
+  "suggestedPrompts": [
+    "帮我定位这个报错的根本原因并给出最小修复方案",
+    "审查这几个文件的改动，检查线程安全与边界条件"
+  ]
+}
